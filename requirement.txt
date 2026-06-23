@@ -1,0 +1,16 @@
+torch==1.10.0+cu111
+torchvision==0.11.0+cu111
+mmcv-full==1.4.0
+numpy>=1.18.5
+opencv-python>=4.4.0
+Pillow>=8.0.0
+matplotlib>=3.3.0
+tqdm>=4.50.0
+terminaltables>=3.1.10
+pycocotools>=2.0.2
+timm==0.4.12
+openslide-python>=1.1.2
+
+# SDPC support is environment-specific. Install the local/vendor package that
+# provides `from sdpc import Sdpc` before running inference on .sdpc slides.
+
